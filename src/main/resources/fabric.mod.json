@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "vtp",
+  "version": "${version}",
+  "name": "Villager Trade Preview「村民交易预览」",
+  "description": "Enjoy the convenience of previewing future trades! 享受查看未来交易的便利！",
+  "authors": [
+    "edeipici"
+  ],
+  "contact": {
+    "homepage": "https://modrinth.com/datapack/villager-trade-preview",
+    "issues": "https://space.bilibili.com/3493295143520788"
+  },
+  "license": "MIT",
+  "icon": "assets/vtp/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.vtp.VillagerTradePreviewMod"
+    ]
+  },
+  "mixins": [
+    "villager-trade-preview.mixins.json"
+  ],
+  "depends": {
+    "fabric-api": "*",
+    "minecraft": ">=26.1"
+  }
+}
